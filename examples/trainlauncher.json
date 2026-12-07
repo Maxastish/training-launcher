@@ -1,0 +1,13 @@
+{
+  "trainer": "toy_trainer.py",
+  "trainer_cwd": ".",
+  "runs_dir": "demo_runs/runs",
+  "results_dir": "demo_runs/results",
+  "queue_dir": "demo_runs/logs",
+  "catalog": "experiments.json",
+  "macros": {"$FULL": ["--iters", "2000"]},
+  "n_folds": 5,
+  "sec_per_it": 0.02,
+  "overhead_min": 0.2,
+  "default_iters": 2000
+}

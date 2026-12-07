@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "trainlauncher"
+version = "0.1.0"
+description = "Window to run, pause, save, stop and continue long training runs, with limits of power, memory and disk"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+dependencies = ["PyQt5>=5.15", "psutil>=5.9"]
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
+[project.scripts]
+trainlauncher = "trainlauncher.launcher:main"
+
+[tool.setuptools]
+packages = ["trainlauncher"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
